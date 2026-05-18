@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ALI BAGS HUB | Carry Your Style</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Montserrat:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#e8e8e8",
+                        "secondary": "#a04100",
+                        "on-surface-variant": "#4c4546",
+                        "inverse-surface": "#2f3131",
+                        "error": "#ba1a1a",
+                        "primary-container": "#1b1b1b",
+                        "secondary-fixed": "#ffdbcc",
+                        "surface-bright": "#f9f9f9",
+                        "tertiary": "#000000",
+                        "on-secondary-fixed": "#351000",
+                        "primary-fixed": "#e2e2e2",
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "background": "#f9f9f9",
+                        "surface-tint": "#5e5e5e",
+                        "outline": "#7e7576",
+                        "on-primary-fixed": "#1b1b1b",
+                        "on-secondary-fixed-variant": "#7a3000",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#e2e2e2",
+                        "surface-container-low": "#f3f3f4",
+                        "surface-dim": "#dadada",
+                        "secondary-container": "#fe6b00",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f0f1f1",
+                        "on-primary-fixed-variant": "#474747",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "on-background": "#1a1c1c",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#c6c6c6",
+                        "on-primary-container": "#848484",
+                        "tertiary-container": "#1b1b1b",
+                        "on-secondary-container": "#572000",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "outline-variant": "#cfc4c5",
+                        "secondary-fixed-dim": "#ffb693",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "on-tertiary-container": "#848484",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-surface": "#1a1c1c",
+                        "surface-container-highest": "#e2e2e2",
+                        "error-container": "#ffdad6",
+                        "primary": "#000000",
+                        "surface": "#f9f9f9",
+                        "surface-container": "#eeeeee"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "stack-lg": "48px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "margin-desktop": "40px",
+                        "stack-sm": "12px",
+                        "stack-md": "24px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Montserrat"],
+                        "button-text": ["Montserrat"],
+                        "display-lg-mobile": ["Montserrat"],
+                        "label-bold": ["Inter"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "button-text": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "label-bold": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-16 bg-surface-container-lowest border-b border-outline-variant">
+<div class="flex items-center gap-4">
+<button class="text-primary hover:opacity-80 transition-opacity active:scale-95 duration-100">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-display-lg-mobile text-display-lg-mobile tracking-tighter uppercase text-primary">ALI BAGS HUB</h1>
+</div>
+<nav class="hidden md:flex gap-gutter items-center">
+<a class="font-label-bold text-label-bold text-secondary" href="#">Home</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:opacity-80" href="#">Shop</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:opacity-80" href="#">New Arrivals</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:opacity-80" href="#">Collections</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="text-primary hover:opacity-80 transition-opacity active:scale-95 duration-100">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="text-primary hover:opacity-80 transition-opacity active:scale-95 duration-100 relative">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+<span class="absolute -top-1 -right-1 bg-secondary-container text-white text-[10px] rounded-full w-4 h-4 flex items-center justify-center font-bold">2</span>
+</button>
+</div>
+</header>
+<main class="pt-16 pb-20 md:pb-0">
+<!-- Hero Section -->
+<section class="relative h-[618px] md:h-[751px] w-full overflow-hidden flex items-center bg-surface-container-highest">
+<img alt="Premium Backpack" class="absolute inset-0 w-full h-full object-cover mix-blend-multiply opacity-90" data-alt="A professional, high-fashion photograph of a sleek, minimalist black leather backpack centered in a bright, airy architectural studio. The lighting is soft and natural, emphasizing the premium textures of the material against a clean white and light grey background. The overall aesthetic is one of expensive utilitarianism, with a focused, minimalist composition that exudes quality and academic rigor." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3g-bdO1GQVU8M98xdLAFxjunKr93MVJdg_rf8kLhBe8LNtBug8ZjjtIP_alEgd6uqIK34CPqOYXP8eS-xZ-NpHJM1OIHrNMOoN9b1u9nK4_GMx1vbjRy1nnwr-KT3t9yW-f28s2SoHBDaKeOXbihqtxJlln1PPLF2JCT1anH3GRxj3yb-raj5b7US_IxnnAG2DBs2N9UTHwoOx4b0xx98JyFQP7jlv59PMIl-PyeW90t5Yv5w-6xAdZFHMHoN1V6wtzN3siQzfOZn"/>
+<div class="relative z-10 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-2xl">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-stack-sm leading-tight">
+                        CARRY YOUR STYLE WITH <span class="text-secondary-container">ALI BAGS HUB</span>
+</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-md max-w-lg">
+                        Engineered for academic excellence and urban exploration. Precision-crafted bags that bridge the gap between utility and luxury.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-secondary-container text-on-secondary px-8 py-4 rounded-none font-button-text text-button-text hover:bg-secondary transition-colors active:scale-95">
+                            SHOP NOW
+                        </button>
+<button class="bg-transparent border-2 border-primary text-primary px-8 py-4 rounded-none font-button-text text-button-text hover:bg-primary hover:text-white transition-all active:scale-95">
+                            EXPLORE COLLECTIONS
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Categories -->
+<section class="py-stack-lg max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex justify-between items-end mb-stack-md">
+<div>
+<span class="font-label-bold text-label-bold text-secondary-container tracking-widest uppercase">The Essentials</span>
+<h3 class="font-headline-md text-headline-md text-primary mt-2">FEATURED CATEGORIES</h3>
+</div>
+<a class="font-label-bold text-label-bold text-primary underline underline-offset-4 hover:text-secondary" href="#">VIEW ALL</a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+<!-- School Bags -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] bg-surface-container-low overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A modern, high-contrast shot of a navy blue school backpack organized with aesthetic stationery and notebooks on a white minimalist desk. The scene is bathed in bright daylight, highlighting a clean, studious atmosphere with a focus on high-quality fabrics and functional design. The style is professional and academic, leaning into premium streetwear vibes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIhR0EfbxY3GPO3Eqf2Cksc-dCcDIVzPtSVrJh-dtvrcunRNzRHC8s3halx6lh2KZHGUZLCS71NDLFI8lfLwj8u4mz5wZgdjwwUJLqAiP9hxUOhxe0irXhRRbsLSPmDdkrL7E2Xgp2pTlVrnB5bpBKxh7_9JzAi96AVzTbOTcAkmdmxfr-FcIeQ3EHVxQRC6VtmQm9qfmPhbw3zMfK0qimUcGUECMc5u8fOwBNvTNIaRf9wFP3D3zYYcspGH99FVB6aKGXo_Y88_t0"/>
+<div class="absolute inset-0 bg-black/5 group-hover:bg-black/20 transition-colors"></div>
+</div>
+<h4 class="font-button-text text-button-text text-primary">SCHOOL BAGS</h4>
+<p class="font-body-md text-[12px] text-on-surface-variant opacity-70">32 ITEMS</p>
+</div>
+<!-- Laptop Bags -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] bg-surface-container-low overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A sleek black professional laptop messenger bag displayed against a textured concrete wall with sharp geometric shadows. The lighting is dramatic and high-contrast, emphasizing the bag's minimalist hardware and premium leather accents. The aesthetic is industrial yet luxury, targeting the modern tech-focused professional or student." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9CvkmzrQ-G8Z8OZEmQ-kVJUq8cIZViLW1cxN0HWHkVcnlZi9F9CPJq0BnO14XvxMOFGqtaP59QmuIyA2mTpKd9MU3qlBBAZh96PjECtP_k_CZPjXLLl4aUV1JLrzWyQGuicCLzBwimh9jbknoLj30esY8lCFugqAUZxQYyLpU1iMv8vLlacRer16GeiY_k6KbXN8Cz7VWQgVx_dU2WIZ-ycT1FkPOPOL12-6N4uWh5WFJrKzlFkvGJVRY_1G8VzzZt5Kw4yKtMKIU"/>
+<div class="absolute inset-0 bg-black/5 group-hover:bg-black/20 transition-colors"></div>
+</div>
+<h4 class="font-button-text text-button-text text-primary">LAPTOP BAGS</h4>
+<p class="font-body-md text-[12px] text-on-surface-variant opacity-70">18 ITEMS</p>
+</div>
+<!-- Travel Bags -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] bg-surface-container-low overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A large, durable canvas and leather travel duffle bag set on a minimalist wooden bench in a bright, modern airport terminal lounge. The background is softly blurred to keep focus on the bag's exquisite craftsmanship and rugged texture. The palette uses warm earth tones and crisp blacks to convey a sense of adventure and luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC238L12qEHmjlx_qHXcjkcYIiMt8bUSqCh5kDFP3hKAXJGQcwA7M8bzIGIK9JiFWhUzDCxe7NyT1obl2S0yGBTEnWaWaU1TO21ySSYlYkPXK0Li-uiIEFruhBIvEFflMeuBUmhtiaIL-l28rsGzMlvjhaLnonfIfffdQpaxskaVoLaMikrMk7F7ZCejovYr-XST4ambI7DqAj2rcxF8UghhzV5RdcQ3gVtxmKHU5ptb8R4u6ZkaGL-gFVrfvj7dGP5xub2OJlSdodg"/>
+<div class="absolute inset-0 bg-black/5 group-hover:bg-black/20 transition-colors"></div>
+</div>
+<h4 class="font-button-text text-button-text text-primary">TRAVEL BAGS</h4>
+<p class="font-body-md text-[12px] text-on-surface-variant opacity-70">24 ITEMS</p>
+</div>
+<!-- Smart Bags -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] bg-surface-container-low overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A high-tech smart backpack featuring integrated USB ports and hidden compartments, presented in a dark, moody studio with subtle orange neon accents reflecting off its water-resistant surface. The lighting is sophisticated, focusing on the technological features and futuristic design. The mood is cutting-edge and efficient." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeS7IPf8Qp2HDCOt-Jl4TXQpU2oImFTqYoRndl9_KcYuMGSx7oHZdvOH_EO1E5zA6f_wbiWJiWJkXSLcd_IVWiXUtv_IarXVC3R9q_HtksP3DlNMdwMxs5cC3wmiAhv1X-9aGmth4JG_0NPfGacXIZbiHqbbLWgeVOv-pZGL_m0AlQuIWUgRwTEZy1Z4Ksq_44a7-c797fbghaqwaeSGLcBc7DTP3_im11Q_q6IyIgChxt6QEpQoV46TMfs4bzKlPR91jDsBinN-Fa"/>
+<div class="absolute inset-0 bg-black/5 group-hover:bg-black/20 transition-colors"></div>
+</div>
+<h4 class="font-button-text text-button-text text-primary">SMART BAGS</h4>
+<p class="font-body-md text-[12px] text-on-surface-variant opacity-70">12 ITEMS</p>
+</div>
+</div>
+</section>
+<!-- Best Sellers -->
+<section class="bg-surface-container-lowest py-stack-lg border-y border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-stack-md">
+<h3 class="font-headline-md text-headline-md text-primary">BEST SELLERS</h3>
+<div class="w-12 h-1 bg-secondary-container mx-auto mt-4"></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Product 1 -->
+<div class="group bg-white border border-surface-container-high hover:shadow-xl transition-shadow">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<span class="absolute top-4 left-4 z-10 bg-secondary-container text-white px-3 py-1 font-label-bold text-[10px] uppercase">30% OFF</span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A premium charcoal grey commuter backpack isolated against a clean white background. The image is crisp with high-definition shadows, highlighting the waterproof zippers and ergonomic straps. The design is utilitarian and sharp, fitting the aesthetic of a high-end academic lifestyle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1HD75bji5HgLnob0Gt4dBD6gooNmE9rnPqp9x1I9whp5UtxZDmXAqq7fcMhgTbLymKjbZsb5Pa7zCqHzeYkIUwxSQur-jYDGcN8xjRDHYopUfQn4muInVd8kGVZ8vtsZad4aXsb8xw6THXmBZ0ftGwJMqRCxJunaQb4dQcTrjw1WjAQ38BdGspSqIa3WIUtaJdb0d6mIpQN700Jm4ds7-rkIRTRweV0Ap0lfeH8SVCSDrMALSFECug62fjU2MaoYIwN_XB95rjkC8"/>
+<button class="absolute bottom-0 left-0 w-full bg-primary text-white py-4 font-button-text translate-y-full group-hover:translate-y-0 transition-transform duration-300 active:bg-secondary">
+                                ADD TO CART
+                            </button>
+</div>
+<div class="p-6">
+<h4 class="font-headline-md text-[18px] text-primary">Vertex Elite Commuter</h4>
+<div class="flex items-center gap-3 mt-2">
+<span class="font-label-bold text-label-bold text-secondary">$89.00</span>
+<span class="font-body-md text-[14px] text-on-surface-variant line-through">$125.00</span>
+</div>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="group bg-white border border-surface-container-high hover:shadow-xl transition-shadow">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A minimalist tan leather backpack for students, styled with a high-end designer look. The bag is placed on a white marble surface, illuminated by bright, clear lighting that makes the leather grain pop. The overall feel is one of sophisticated, timeless style and durability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCniJdfYMrY6o-yvXWczPHxXKLBTt7eyEpg1nIxLw5swv2RL5jTtynXSfbJ1VhvV04eR2hQkwq-rTbA6V_2XdLnjsSHUkUOhAKY1NBxBj7lFp314hqcCwybJ_yKxYzvDTx1Huwk93_xB1HS_iBD1KLaZ61SahRoSbJmBnbzYj9B-jtqkaXEb_tnal2oBtwXSn8khaNL1YGdSbybgX-mr33NfB4ufLAsR_zXNw61W09S839hWv9pjsbZgLu0cTjvlawUZAQXqEZkq51w"/>
+<button class="absolute bottom-0 left-0 w-full bg-primary text-white py-4 font-button-text translate-y-full group-hover:translate-y-0 transition-transform duration-300 active:bg-secondary">
+                                ADD TO CART
+                            </button>
+</div>
+<div class="p-6">
+<h4 class="font-headline-md text-[18px] text-primary">Heritage Leather Scout</h4>
+<div class="flex items-center gap-3 mt-2">
+<span class="font-label-bold text-label-bold text-secondary">$145.00</span>
+</div>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="group bg-white border border-surface-container-high hover:shadow-xl transition-shadow">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<span class="absolute top-4 left-4 z-10 bg-primary text-white px-3 py-1 font-label-bold text-[10px] uppercase">NEW</span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A futuristic black tech-pouch or small bag with iridescent accents, showcasing high-tech materials and modular attachments. Photographed in a clean, minimalist setting with sharp, cool lighting. The image emphasizes innovation and technical precision for the modern student." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0LuycGjnPPWNq_U1qV3WC8Lwm88h42sxSTyivTHSEVYBsw5t-3lsQwnXliPUBmPSZuYneJhpw1u59P9CNwz7htELXerxX0tlzjttweWzcS3uSqvS_YI3JNb1KMSk0s_vVbAj2GvtBhSw04MsfW7N5Lq_2KV9ykWfI7bgiTqf5anwP_Ch5oZcN3-cCn2LwN7oSuIY8xwg9ckOF4jyQo1YT2WDKIfMTyzR3IGMz76WwPa8fF4fnxiMF0mI4jbYJQxAhMBRDhqxJ0A_Z"/>
+<button class="absolute bottom-0 left-0 w-full bg-primary text-white py-4 font-button-text translate-y-full group-hover:translate-y-0 transition-transform duration-300 active:bg-secondary">
+                                ADD TO CART
+                            </button>
+</div>
+<div class="p-6">
+<h4 class="font-headline-md text-[18px] text-primary">Nova Tech Modular</h4>
+<div class="flex items-center gap-3 mt-2">
+<span class="font-label-bold text-label-bold text-secondary">$55.00</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Discount Banner -->
+<section class="bg-secondary-container py-12 px-margin-mobile overflow-hidden relative">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+<div class="relative z-10">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white leading-none">UP TO 30% OFF</h2>
+<p class="font-headline-md text-white/90 mt-2">OUR ANNUAL RIGOR COLLECTION SALE</p>
+</div>
+<button class="relative z-10 bg-primary text-white px-10 py-4 font-button-text text-button-text hover:bg-black transition-transform active:scale-95">
+                    CLAIM DISCOUNT
+                </button>
+<!-- Decorative background text -->
+<div class="absolute -right-10 top-1/2 -translate-y-1/2 font-display-lg text-[120px] text-black/5 select-none pointer-events-none whitespace-nowrap hidden lg:block">
+                    ALI BAGS HUB
+                </div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-stack-lg bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="flex flex-col items-center text-center p-8 bg-white/50 border border-outline-variant/30">
+<span class="material-symbols-outlined text-[48px] text-secondary-container mb-4" data-icon="local_shipping">local_shipping</span>
+<h4 class="font-button-text text-button-text text-primary mb-2">FREE DELIVERY</h4>
+<p class="font-body-md text-on-surface-variant max-w-[240px]">Complimentary premium shipping on all orders over $150.</p>
+</div>
+<div class="flex flex-col items-center text-center p-8 bg-white/50 border border-outline-variant/30">
+<span class="material-symbols-outlined text-[48px] text-secondary-container mb-4" data-icon="verified">verified</span>
+<h4 class="font-button-text text-button-text text-primary mb-2">HIGH QUALITY</h4>
+<p class="font-body-md text-on-surface-variant max-w-[240px]">Military-grade durability paired with artisan leathercraft.</p>
+</div>
+<div class="flex flex-col items-center text-center p-8 bg-white/50 border border-outline-variant/30">
+<span class="material-symbols-outlined text-[48px] text-secondary-container mb-4" data-icon="sell">sell</span>
+<h4 class="font-button-text text-button-text text-primary mb-2">AFFORDABLE PRICES</h4>
+<p class="font-body-md text-on-surface-variant max-w-[240px]">Direct-to-consumer pricing for high-end equipment.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="py-stack-lg border-t border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<div class="max-w-2xl mx-auto">
+<h3 class="font-display-lg-mobile text-display-lg-mobile text-primary mb-4 uppercase">STAY IN THE HUB</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-md">Join our inner circle for early access to drops, exclusive student discounts, and academic lifestyle curation.</p>
+<form class="flex flex-col sm:flex-row gap-0 max-w-lg mx-auto border-2 border-primary">
+<input class="flex-grow px-6 py-4 bg-transparent font-label-bold text-label-bold text-primary focus:ring-0 border-none outline-none" placeholder="ENTER YOUR EMAIL" type="email"/>
+<button class="bg-primary text-white px-8 py-4 font-button-text text-button-text hover:bg-secondary transition-colors" type="submit">
+                            SUBSCRIBE
+                        </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-lg px-margin-mobile flex flex-col items-center gap-stack-md text-center bg-primary text-on-primary">
+<h2 class="font-headline-md text-headline-md text-white uppercase tracking-tighter">ALI BAGS HUB</h2>
+<div class="flex flex-wrap justify-center gap- gutter font-body-md text-body-md">
+<a class="text-surface-variant opacity-70 hover:text-white transition-colors" href="#">About Us</a>
+<a class="text-surface-variant opacity-70 hover:text-white transition-colors" href="#">Shipping &amp; Returns</a>
+<a class="text-surface-variant opacity-70 hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="text-surface-variant opacity-70 hover:text-white transition-colors" href="#">Contact</a>
+</div>
+<div class="flex gap-4 mt-4">
+<a class="hover:text-secondary-fixed transition-colors" href="#"><span class="material-symbols-outlined" data-icon="public">public</span></a>
+<a class="hover:text-secondary-fixed transition-colors" href="#"><span class="material-symbols-outlined" data-icon="alternate_email">alternate_email</span></a>
+<a class="hover:text-secondary-fixed transition-colors" href="#"><span class="material-symbols-outlined" data-icon="share">share</span></a>
+</div>
+<p class="font-body-md text-body-md opacity-50 mt-8">© 2024 ALI BAGS HUB. ENGINEERED FOR RIGOR.</p>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 px-4 pb-safe bg-surface-container-lowest border-t border-outline-variant rounded-t-xl shadow-lg">
+<a class="flex flex-col items-center justify-center text-secondary font-bold transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-bold text-[10px] mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="local_mall">local_mall</span>
+<span class="font-label-bold text-[10px] mt-1">Shop</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="font-label-bold text-[10px] mt-1">Saved</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-bold text-[10px] mt-1">Account</span>
+</a>
+</nav>
+</body></html>
